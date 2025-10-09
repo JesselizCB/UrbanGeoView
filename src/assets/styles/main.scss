@@ -1,0 +1,4 @@
+// Archivo principal de estilos que importa todos los módulos de SCSS
+@use './variables.scss';
+@use './base.scss';
+@use './components.scss';
